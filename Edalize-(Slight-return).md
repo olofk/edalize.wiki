@@ -25,6 +25,7 @@ The build phase should only execute ninja (or similar) to run the graph to compl
 
 The run phase needs to be better defined. It has runtime parameters
 
+![](https://github.com/olofk/edalize/blob/esr/edalize_ng.png)
 # Stages (nodes?)
 
 A node in the graph gets a EDAM file as an input, which in turn describe what the node should do. After completion it creates a new EDAM file describing the files it has created that are relevant for another stage. 
